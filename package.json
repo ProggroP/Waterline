@@ -1,0 +1,106 @@
+{
+    "author": "Axel Kark",
+    "dependencies": {
+        "@rebble/clay": "1.0.8"
+    },
+    "keywords": [
+        "pebble-app",
+        "watchface",
+        "waterline"
+    ],
+    "name": "waterline",
+    "pebble": {
+        "capabilities": [
+            "configurable",
+            "health"
+        ],
+        "displayName": "Waterline",
+        "enableMultiJS": true,
+        "messageKeys": [
+            "THEME",
+            "SHOW_DATE",
+            "SHOW_STEPS",
+            "SHOW_BATTERY",
+            "COLOR_FILL",
+            "COLOR_LINES",
+            "COLOR_LINES_FILL",
+            "COLOR_DIGITS",
+            "COLOR_TEXT"
+        ],
+        "projectType": "native",
+        "resources": {
+            "media": [
+                {
+                    "type": "bitmap",
+                    "name": "DIGIT_0",
+                    "file": "images/digit_0.png",
+                    "memoryFormat": "SmallestPalette"
+                },
+                {
+                    "type": "bitmap",
+                    "name": "DIGIT_1",
+                    "file": "images/digit_1.png",
+                    "memoryFormat": "SmallestPalette"
+                },
+                {
+                    "type": "bitmap",
+                    "name": "DIGIT_2",
+                    "file": "images/digit_2.png",
+                    "memoryFormat": "SmallestPalette"
+                },
+                {
+                    "type": "bitmap",
+                    "name": "DIGIT_3",
+                    "file": "images/digit_3.png",
+                    "memoryFormat": "SmallestPalette"
+                },
+                {
+                    "type": "bitmap",
+                    "name": "DIGIT_4",
+                    "file": "images/digit_4.png",
+                    "memoryFormat": "SmallestPalette"
+                },
+                {
+                    "type": "bitmap",
+                    "name": "DIGIT_5",
+                    "file": "images/digit_5.png",
+                    "memoryFormat": "SmallestPalette"
+                },
+                {
+                    "type": "bitmap",
+                    "name": "DIGIT_6",
+                    "file": "images/digit_6.png",
+                    "memoryFormat": "SmallestPalette"
+                },
+                {
+                    "type": "bitmap",
+                    "name": "DIGIT_7",
+                    "file": "images/digit_7.png",
+                    "memoryFormat": "SmallestPalette"
+                },
+                {
+                    "type": "bitmap",
+                    "name": "DIGIT_8",
+                    "file": "images/digit_8.png",
+                    "memoryFormat": "SmallestPalette"
+                },
+                {
+                    "type": "bitmap",
+                    "name": "DIGIT_9",
+                    "file": "images/digit_9.png",
+                    "memoryFormat": "SmallestPalette"
+                }
+            ]
+        },
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "emery",
+            "gabbro"
+        ],
+        "uuid": "0045911e-bb12-4bf5-974c-e6ab51818859",
+        "watchapp": {
+            "watchface": true
+        }
+    },
+    "version": "1.0.0"
+}

@@ -1,0 +1,7 @@
+{
+  "presets": [
+    { "name": "ocean",  "time": "10:38:00", "settings": { "THEME": "0" } },
+    { "name": "sunset", "time": "12:22:00", "settings": { "THEME": "6" } },
+    { "name": "mint",   "time": "08:51:00", "settings": { "THEME": "3" } }
+  ]
+}

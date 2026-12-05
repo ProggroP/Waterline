@@ -1,0 +1,44 @@
+Waterline - Rebble App Store listing
+
+Wird bei jeder Veroeffentlichung mit aktualisiert. Englisch, reiner Text,
+jeder Absatz und jeder Listenpunkt auf EINER Zeile (der Store uebernimmt
+Umbrueche woertlich). Pruefen mit .\pb.ps1 finish waterline
+
+-------------------------------------------------------------------------
+
+TITLE
+
+Waterline
+
+
+TAGLINE
+
+A huge hour and a water level for the minutes: readable at a glance, even without glasses.
+
+
+DESCRIPTION
+
+Waterline shows the hour as a number that fills the whole screen. The minutes are a water level: twelve horizontal lines split the face into 5-minute bands, and the black from the top pushes the colour down to the current minute. Thick lines mark quarter past, half past and quarter to, so a blurry glance is enough to tell 10:38 from 10:10.
+
+As the hour passes, the colour drains away. The date, today's step count and five battery dots sit at the edges where they never cover the hour. Made for Pebble Time 2 and Pebble Round 2.
+
+
+SETTINGS
+
+- Colour theme - 11 ready-made themes (Ocean, Lagoon, Forest, Mint, Ember, Amber, Sunset, Violet, Rose, Lime, Graphite) or Custom.
+- Custom colours - level colour, lines on black and on the level colour, hour, and the small text. Shown when the theme is Custom.
+- Show - date, steps today and battery dots, each on or off.
+
+12 or 24 hour format follows the watch setting.
+
+
+CATEGORY
+
+Watchfaces
+
+
+RELEASE NOTES
+
+1.0.0
+
+First release.
